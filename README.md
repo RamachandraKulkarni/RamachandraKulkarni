@@ -1,91 +1,59 @@
-<!-- Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Ramachandra%20Kulkarni&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Automation%20%C2%B7%20Web%20Orchestration&descAlignY=60&descSize=15&animation=fadeIn" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Ramachandra Kulkarni. AI infra builder. Backend engineer in energy markets.">
+</picture>
 
-<!-- Typing tagline -->
-<div align="center">
-  <a href="https://github.com/RamachandraKulkarni">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00C9FF&center=true&vCenter=true&width=620&lines=Software+Engineer+based+in+Phoenix%2C+AZ;Building+reliable+test+automation+at+scale;Playwright+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+CI%2FCD" alt="Typing SVG" />
-  </a>
-</div>
+I build infrastructure for AI systems: verifiable agent execution, model serving, and tooling that keeps AI-written code readable.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ramachandrakulkarni"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:ramachandra.kulkarni@example.com"><img src="https://img.shields.io/badge/Email-Reach%20out-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/RamachandraKulkarni"><img src="https://img.shields.io/github/followers/RamachandraKulkarni?style=flat-square&label=Follow&logo=github&color=181717&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=RamachandraKulkarni&style=flat-square&color=2c5364&label=Profile+Views" />
-</p>
+- Backend engineer on an energy-market trading platform, in Java, Spring, Oracle and React.
+- Served models with vLLM and NVIDIA Triton on Kubernetes (EKS, AKS). AMD ROCm Certified Associate.
+- M.S. in Information Technology, Arizona State University, 4.0 GPA.
+- Based in Seattle. Open to full-time backend, platform and AI infrastructure roles.
 
----
+<!-- now:start -->
+Recently pushed: [RamachandraKulkarni.github.io](https://github.com/RamachandraKulkarni/RamachandraKulkarni.github.io), [codebase-readback](https://github.com/RamachandraKulkarni/codebase-readback), [network-forensics](https://github.com/RamachandraKulkarni/network-forensics)
+<!-- now:end -->
 
-## About
+### Selected work
 
-Software engineer focused on **browser automation, test infrastructure, and developer tooling**. I like turning brittle manual workflows into reliable pipelines and shipping tooling that other engineers actually want to use.
+<a href="https://github.com/RamachandraKulkarni/arc-protocol"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-arc-protocol-dark.svg"><img src="assets/project-arc-protocol-light.svg" width="49%" alt="ARC Protocol: cryptographic receipts for multi-agent execution"></picture></a>
+<a href="https://git-context.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-git-context-dark.svg"><img src="assets/project-git-context-light.svg" width="49%" alt="git-context.com: turns a GitHub repository into an LLM context file"></picture></a>
+<a href="https://github.com/RamachandraKulkarni/codebase-readback"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-codebase-readback-dark.svg"><img src="assets/project-codebase-readback-light.svg" width="49%" alt="codebase-readback: rewrites AI-generated code so humans can read it"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-retry-after-dark.svg"><img src="assets/project-retry-after-light.svg" width="49%" alt="Retry-After: The Handler, a browser programming game about AI infra operations, in progress"></picture>
 
-- 🔭 Currently working on Playwright-based automation frameworks and CI/CD orchestration
-- 🌱 Exploring AI-assisted testing, contract testing, and observability for test suites
-- 📍 Phoenix, Arizona
-- 💬 Ask me about end-to-end testing strategy, flaky-test triage, or scraping at scale
+### Self-play poker bot
 
----
+A bot that learns three-card poker by playing itself, using counterfactual regret minimization. Exploitability is what a perfect opponent could still win from it per hand, so zero is a Nash equilibrium. It trains 200 iterations a night; on the page you can train it yourself in a second and play it.
 
-## Tech Stack
+<a href="https://ramachandrakulkarni.github.io/kuhn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kuhn-bot-dark.svg"><img src="assets/kuhn-bot-light.svg" width="100%" alt="Kuhn poker bot: self-play iterations and exploitability, with a link to play it"></picture></a>
 
-#### Languages
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+### Stack
 
-#### Automation & Testing
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+| | |
+| :-- | :-- |
+| **AI infra** | vLLM, NVIDIA Triton, Kubernetes (EKS, AKS), CUDA, ROCm |
+| **Backend** | Java, Spring, Oracle, Python, Node.js |
+| **Frontend** | TypeScript, React |
+| **Systems** | Linux, AWS, TCP/IP, gRPC, Wireshark |
 
-#### DevOps & Cloud
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### Telemetry
 
-#### Tools & Platforms
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Workday](https://img.shields.io/badge/Workday-F38B00?style=for-the-badge&logo=workday&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg">
+  <img src="assets/telemetry-light.svg" width="100%" alt="GitHub contributions, active days, streak and language split over the last 12 months">
+</picture>
 
----
+### Sign the ledger
 
-## GitHub Stats
+This page keeps a transparency log built on [arc-protocol](https://github.com/RamachandraKulkarni/arc-protocol). Click the button and a GitHub Action signs an entry for your login with Ed25519, appends it to a Merkle tree, and replies with your inclusion proof. The output below is the real result of `python3 ledger/verify_ledger.py`, rerun after every signature.
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RamachandraKulkarni&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RamachandraKulkarni&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
-</div>
+<!-- ledger:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ledger-terminal-dark.svg"><img src="assets/ledger-terminal-light.svg" width="100%" alt="Animated output of the ledger verification script"></picture>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RamachandraKulkarni&theme=tokyonight&hide_border=true" />
-</div>
+<p align="center"><a href="https://github.com/RamachandraKulkarni/RamachandraKulkarni/issues/new?title=ledger%3A+sign&body=Press+Submit+new+issue+to+sign+the+ledger+with+your+GitHub+login."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-sign-ledger-dark.svg"><img src="assets/button-sign-ledger-light.svg" width="220" alt="Sign the ledger"></picture></a><br>
+<sub>No signatures yet.</sub></p>
+<!-- ledger:end -->
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RamachandraKulkarni&theme=tokyo-night&hide_border=true&area=true" />
-</div>
+### Contact
 
----
-
-## Contribution Graph
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/RamachandraKulkarni/RamachandraKulkarni/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-</div>
-
----
-
-<div align="center">
-  <sub>Open to collaboration on automation, testing infrastructure, and developer tooling.</sub>
-</div>
+[ramachandrakulkarni.com](https://ramachandrakulkarni.com) / [LinkedIn](https://www.linkedin.com/in/kulkarniramachandra) / [GitHub](https://github.com/RamachandraKulkarni)

@@ -1,0 +1,65 @@
+{
+  "name": "Ramachandra Kulkarni",
+  "tagline": "AI infra builder. Backend engineer in energy markets.",
+  "location": "Seattle, WA",
+  "focus_lines": [
+    { "label": "agents", "text": "signed receipts and a Merkle log for multi-agent execution" },
+    { "label": "serving", "text": "vLLM, NVIDIA Triton, Kubernetes on EKS and AKS" },
+    { "label": "backend", "text": "Java, Spring and Oracle for energy-market trading" }
+  ],
+  "excluded_languages": ["HTML", "CSS"],
+  "projects": [
+    {
+      "slug": "arc-protocol",
+      "category": "Protocol",
+      "status": "MIT, on PyPI",
+      "name": "ARC Protocol",
+      "description_lines": [
+        "Cryptographic receipts for multi-agent execution.",
+        "Ed25519-signed, logged to an RFC 6962 Merkle tree,",
+        "auditable without trusting the agent or its operator."
+      ],
+      "stack": "Python / Ed25519 / Merkle transparency log",
+      "url": "https://github.com/RamachandraKulkarni/arc-protocol"
+    },
+    {
+      "slug": "git-context",
+      "category": "Tool",
+      "status": "live",
+      "name": "git-context.com",
+      "description_lines": [
+        "Turns a GitHub repository into a context file an",
+        "LLM can read in one pass, by filtering and chunking",
+        "the code. 300+ repositories processed."
+      ],
+      "stack": "Repository filtering / chunking",
+      "url": "https://git-context.com"
+    },
+    {
+      "slug": "codebase-readback",
+      "category": "Agent skill",
+      "status": "public",
+      "name": "codebase-readback",
+      "description_lines": [
+        "Rewrites AI-generated code so humans can read it,",
+        "then reruns the behavior tests it wrote beforehand",
+        "to prove nothing changed."
+      ],
+      "stack": "Java / TypeScript / behavior-locked rewrites",
+      "url": "https://github.com/RamachandraKulkarni/codebase-readback"
+    },
+    {
+      "slug": "retry-after",
+      "category": "Game",
+      "status": "in progress",
+      "name": "Retry-After: The Handler",
+      "description_lines": [
+        "A browser programming game about LLM APIs and AI",
+        "infra operations. You play by writing code, in the",
+        "spirit of The Farmer Was Replaced."
+      ],
+      "stack": "Private while Act 1 is built",
+      "url": null
+    }
+  ]
+}

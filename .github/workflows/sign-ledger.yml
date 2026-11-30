@@ -1,0 +1,54 @@
+name: Sign ledger
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+# Entries are appended one at a time so two signers cannot claim the same sequence number.
+concurrency:
+  group: ledger
+  cancel-in-progress: false
+
+jobs:
+  sign:
+    if: "github.event.issue.title == 'ledger: sign'"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install arc-protocol
+        run: python3 -m pip install --quiet arc-protocol==1.1.4
+
+      # The login reaches the script as an environment variable, never as shell text.
+      - name: Sign an entry for the visitor
+        env:
+          ARC_SIGNING_KEY_HEX: ${{ secrets.ARC_SIGNING_KEY_HEX }}
+          SIGNER_LOGIN: ${{ github.event.issue.user.login }}
+        run: python3 ledger/sign_ledger.py > "$RUNNER_TEMP/reply.md"
+
+      - name: Verify the ledger and render it
+        run: |
+          python3 ledger/verify_ledger.py > "$RUNNER_TEMP/verification.txt"
+          python3 profile/render_ledger_section.py < "$RUNNER_TEMP/verification.txt"
+          python3 profile/render_static_cards.py
+
+      - name: Commit the ledger
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md ledger assets
+          if ! git diff --staged --quiet; then
+            git commit -m "Append ledger entry"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Reply and close the issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --comment "$(cat "$RUNNER_TEMP/reply.md")"
